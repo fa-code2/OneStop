@@ -74,7 +74,7 @@ Make sure you have Node.js and npm installed on your machine.
 
 1.  Clone the repository:
     ```sh
-    git clone [https://github.com/your-username/onestop.git](https://github.com/your-username/onestop.git)
+    git clone https://github.com/AsifQamar/OneStop.git
     ```
 2.  Navigate to the backend directory and install NPM packages:
     ```sh
